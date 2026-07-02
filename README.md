@@ -33,6 +33,10 @@ While building this project, I practiced:
 * Working with images and assets
 * Organizing project files
 
+## Live Site
+
+https://saadabeqqual007-ctrl.github.io/social-links-profile/
+
 ## Author
 
 GitHub: [saadabeqqual007-ctrl](https://github.com/saadabeqqual007-ctrl)
